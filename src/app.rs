@@ -226,7 +226,6 @@ impl App {
                     ui.add_space(8.0);
                     ui.label(format!("Crc: {}", record.crc));
                     ui.label(format!("FREXITIP: {}", record.frexitip));
-                    ui.label("This cannot be undone.");
                     ui.add_space(8.0);
                     ui.horizontal(|ui| {
                         let delete = egui::Button::new(RichText::new("Delete").color(Color32::WHITE))

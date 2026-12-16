@@ -55,7 +55,7 @@ pub fn connect() -> Result<Connection<'static>, DbError> {
 /// READ
 pub fn fetch_all(conn: &Connection<'_>) -> Result<Vec<Record>, DbError> {
     let sql = "SELECT CONVERT(nvarchar(36), Id), Crc, FREXITIP \
-               FROM dbo.ISAPIFREXITIP ORDER BY FREXITIP, Id";
+               FROM dbo.ISAPIFREXITIP ORDER BY Crc";
     let mut records = Vec::new();
     if let Some(mut cursor) = conn.execute(sql, (), None)? {
         let mut buf: Vec<u16> = Vec::new();
