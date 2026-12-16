@@ -1,0 +1,9 @@
+[package]
+name = "frexitip_manager"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.31"
+egui_extras = "0.31"
+odbc-api = "30.1.0"
